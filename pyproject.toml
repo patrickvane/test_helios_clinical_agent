@@ -1,0 +1,26 @@
+[project]
+name = "helios-clinical-agent"
+version = "0.1.0"
+description = "Clinical analysis agent - FHIR parsing, temporal indexing, and multi-system finding detection"
+requires-python = ">=3.11"
+dependencies = [
+    "fhir.resources>=8.2.0",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.14.0",
+    "mypy>=1.19.0",
+    "pytest>=9.0.0",
+]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
